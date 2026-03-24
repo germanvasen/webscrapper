@@ -2,4 +2,4 @@ requests
 beautifulsoup4
 pandas
 openpyxl
-streamlit
+streamlit==1.55.0
